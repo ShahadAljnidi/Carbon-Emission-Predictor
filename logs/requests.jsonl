@@ -1,0 +1,5 @@
+{"ts": "2026-12-06T02:13:49.978+00:00", "request_id": "8d379d62b69b411285e1a7c96deaf0ad", "status": "error", "error": "ValidationError", "fields": [""]}
+{"ts": "2026-12-06T02:22:43.496+00:00", "request_id": "f71b5af94759476f8fbc8392ee589350", "model_name": "hist_gb_log", "status": "ok", "error": null, "latency_ms": 287.2, "predicted_emission": 2918.2}
+{"ts": "2026-12-06T02:24:07.109+00:00", "request_id": "19d007b647bb40c9988622b231223f21", "model_name": "hist_gb_log", "status": "ok", "error": null, "latency_ms": 16.7, "predicted_emission": 2918.2}
+{"ts": "2026-12-06T02:24:07.319+00:00", "request_id": "889fdc0af45d4215819a369f8d90f9ef", "status": "error", "error": "ValidationError", "fields": [""]}
+{"ts": "2026-12-06T02:39:56.457+00:00", "request_id": "ui-17a07f81762b", "model_name": "hist_gb_log", "status": "ok", "error": null, "latency_ms": 78.6, "predicted_emission": 2889.7}
